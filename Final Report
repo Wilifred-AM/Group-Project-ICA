@@ -1,0 +1,66 @@
+Final Report: Vulnerable Employment in Pakistan, 1991–2025
+Team: Ashal Malik, Hassan Bilal, Arsalan Malik, Saad Naseem
+Dataset: World Bank, World Development Indicators: "Vulnerable employment, total (% of total employment) (modeled ILO estimate)", indicator code SL.EMP.VULN.ZS (CSV file, last updated 11 November 2026)
+Status: Descriptive analysis of modeled national estimates. It describes patterns and does not explain their causes.
+Executive summary
+In 2025, the percentage of 'vulnerable employment' dropped from 65.8% in 1991, meaning over half of the labour force in Pakistan was now in 'vulnerable employment'. Vulnerable employment is defined as own-account workers and contributing family workers, as a percentage of total employment. The 10.3-point drop was not even and has slowed down. The share decreased on average by approximately 0.31 points per year over the whole period, and approximately 0.19 points per year since 2005. 
+In comparison to the regional and global standards, Pakistan still has a high share. It is 19.4 points above the world bank region (Middle East, North Africa, Afghanistan and Pakistan (MENAAP): 36.1) average and 13.1 points above the world average (42.4). It is ranked sixth from the bottom of the eight South Asian neighbours, with the same ranking as 1991. These are only approximations and merely a description of the pattern. They can't explain the movement of the share.
+Research question
+How did the share of vulnerable employment in Pakistan's workforce change between 1991 and 2025? How does Pakistan compare with its region, its South Asian neighbours and the world average?
+Data and method
+The file is the World Bank's "standard download" for one indicator. It contains 266 rows: 217 economies and 49 economy aggregates by region and/or by income. 70 columns: country name and code, indicator name and code, and one column for each year from 1960 to 2025.
+We made sure to check the file before analyzing it:
+•	Structure: Only one indicator in the file. Does not have any duplicate rows or country codes.
+•	Coverage: no values exist before 1991, so we analysed 1991 to 2025.
+•	Missing values: 1,099 of the 9,310 cells for 1991–2025 are empty (11.8%). Most of the data is from the 30 economies that do not have data. Nearly all of these are small states or territories, such as Andorra, Bermuda and Monaco.
+•	Series that stop early: Ukraine ends in 2021, Sudan and West Bank and Gaza in 2022, Lebanon and South Sudan in 2023.
+•	Pakistan: 35 values are there from 1991 till 2025.
+•	Value ranges: All values are within 0.2% to 95.5%, which is within possible values of 0 to 100.
+We then added the following for Pakistan: Levels in each year, overall change, decade averages and year-on-year change. A straight-line trend (least-squares slope, in %/year) was also fit. As a comparison, the values for the seven other countries in South Asia, the World Bank's MENAAP and South Asian aggregates were taken for the year 1991 and 2025. We also put Pakistan on the list of 182 economies having a 2025 value. All calculations were done in Python (pandas and NumPy).
+Now, the World Bank has repositioned Pakistan to MENAAP, instead of South Asia. Therefore the South Asia aggregate of the file has only six countries – Bangladesh, Bhutan, India, Maldives, Nepal and Sri Lanka.
+Findings
+The proportion of vulnerable employment in Pakistan decreased from 65.8% in 1991 to 55.5% in 2025, decreasing by 10.3 percentage points. Among the values in this series, the lowest value is the 2025 value.
+Pakistan over time
+•	Decade averages: 64.7% (1991–2000), 59.8% (2001–2010), 58.2% (2011–2020) and 55.9% (2021–2025).
+•	Uneven path: the largest one-year falls came in 2002 (−4.3 points) and 2005 (−3.1 points). The largest rise came in 2019 (+2.6 points, from 55.6% to 58.2%). The share then fell again every year to 2025.
+•	Slowing trend: the straight-line trend is −0.31 points a year for 1991–2025, but only −0.19 points a year for 2005–2025.
+Figure 1. Vulnerable employment in Pakistan relative to MENAAP regional averages (in Pakistan, Arab and Middle East, and North and South America) and world average (1991-2025).
+ 
+World Bank WDI, SL.EMP.VULN.ZS (modeled ILO estimates), file updated 11 Nov 2026 · 1991–2025
+Pakistan's performance against its region, South Asia and The World.
+•	Regional average In all years, the share of Pakistan is higher than the MENAAP since 1991. In 2025 the gap is 19.4 points (55.5% against 36.1%).
+•	World average: In each year Pakistan's performance has been higher than the world average. The gap narrowed from 17.0 points in 1991 to 13.1 points in 2025.
+•	South Asian neighbours: In 1991 and 2025, Pakistan was the sixth largest of the eight countries of South Asia. Both Sri Lanka and Maldives have lower figures. According to the World Bank, the average for the six countries in South Asia is 69.7%.
+•	Closest neighbour: Bangladesh is closest to Pakistan in 2025 (57.3% vs 55.5%). Pakistan's share was the higher of the two in 2014–2017 and 2019–2020.
+•	Income level: Vulnerable employment is negatively associated with income. Of people in low-income countries, 76.1% live in poverty in 2025, 65.5% live in lower-middle-income countries, and 34.8% live in upper-middle-income countries, and 8.0% live in high-income countries. The country of Pakistan is a lower-middle income country with a score of 9.9 points lower than the average score of its income group.
+•	Global rank: Pakistan is 47th amongst 182 economies. The middle economy is at 28.7%.
+Figure 2. Vulnerable employment in the eight South Asian countries, two World Bank regional averages and the world average, 1991 and 2025. The World Bank's South Asia region covers six countries and excludes Pakistan and Afghanistan; MENAAP is Middle East, North Africa, Afghanistan and Pakistan.
+ 
+World Bank WDI, SL.EMP.VULN.ZS (modeled ILO estimates), file updated 11 Nov 2026 · 8 South Asian countries plus regional and world averages
+Interpretation
+The level of vulnerable employment in Pakistan has decreased with time but is still higher than in Pakistan's region and the world. Over half of its employees are still engaged in the types of work that lack the most favorable contract, social security and regular income.
+The fall also indicates greater proportion of the Pakistani work force involved in more formal employment. The majority of the employment is wage and salaried employment plus the employers (+44.5% in 2025 against +34.2% in 1991). This means that there is a trend towards formal jobs, but not necessarily to completely eradicate informal jobs; at least, in some parts of Pakistan.
+This is in keeping with the general trend in the data: vulnerable employment rates are higher in less developed economies, as reflected in the averages of income groups. The rates in more developed regions are much lower: In 2025, North America was at 4.5%.
+The lower share for Pakistan compared with India and the South Asia average does not indicate that its labour market is just "better". The share is quite sensitive to the amount of activity in farm and household businesses and the nature of the classifications of workers in national surveys. No measurements were taken here of either.
+The sharp changes in 2002 and 2019 as well as the changes between 2004 and 2005 are likely due to the new survey rounds and/or to changes in the ILO model, rather than changes in the labour market. These cannot be distinguished on this data set.
+This high proportion implies that there is a considerable amount of informal and unprotected workforce in Pakistan. But vulnerable employment is not the same thing as informal employment. A wage worker with no contract is informal but is not counted as vulnerable here. This data set thus does not provide precise measures of the size of the informal sector and it also is likely to underestimate job insecurity. A variety of causes that are shown in our infographic are not variables in the dataset, including low education and skills.
+Limitations
+1.	Survey-based, modeled estimates: The figure is from household labour force surveys, in which individuals indicate the status of their own employment, and the ILO model provides the data for the year when no survey was conducted. There is no contractual record or employment history for many vulnerable workers, and the estimates of the number of people involved in the survey have sampling error. The data for many values are not exact measurements, but rather estimates, including the most recent years.
+2.	One total figure: there is no division by sex, age, rural or urban location, sector or province. The data cannot be used to test claims related to women, rural workers or agriculture.
+3.	Employment status only: the indicator measures type of job, not wages, contracts or social-security coverage. It also excludes those who work as informal laborers.
+4.	Comparability: Definition and time of surveys vary by country. The South Asia and the world figures are weighted averages, in which large countries have a large influence, with India dominating the South Asia figure. The regional groups of the World Bank also alter as Pakistan is no longer included in South Asia but is rather included in MENAAP.
+5.	Missing data: 30 economies have no data. The ranking of Pakistan is based on the value of 182 economies at 2025.
+6.	Descriptive only: the analysis describes patterns and does not tell what causes them. The trend lines are a summary of the past and not predictions about the future.
+Conclusion
+Pakistan’s vulnerable-employment rate has declined by nearly 10 points since 1991, but it remains fairly high. It covers more than half of all employment in 2025 and stays above both the MENAAP regional average and the world average. The rate of progress during the past twenty years has been less than in the 90s. The share of Pakistan is, however, less than that of most of its South Asian neighbours.
+In our opinion, the level of vulnerable employment will remain high in the country until the informal sector is brought into the formal sector – either by registering the businesses or by having written contracts and social-security coverage. The slow trend supports the first part of this: if the 2005–2025 trend simply continued, the share would take about 30 years to fall below 50%. This question of whether formalisation would speed up the process is a question for policy and this data cannot be used to test.
+The data point to a large informal workforce but cannot measure its exact size. A subsequent study would require a breakdown of data by sex, by sector and location, and by direct data on contracts and social protection, such as Pakistan's Labour Force Survey.
+Team contribution statement
+•	Arsalan Malik: Team Leader
+•	Hassan Bilal: Data Lead
+•	Saad Naseem: Analysis Lead
+•	Ashal Malik: Spokesperson
+All members reviewed the final report and can explain the analysis.
+References
+World Bank. Vulnerable employment, total (% of total employment) (modeled ILO estimate), indicator SL.EMP.VULN.ZS. World Development Indicators, data from the International Labour Organization (ILOSTAT). https://data.worldbank.org/indicator/SL.EMP.VULN.ZS. Data file last updated 11 November 2026.
+World Bank Data Blog (8 December 2025). What happens when regional boundaries change — and why it matters for development? https://blogs.worldbank.org/en/opendata/what-happens-when-regional-boundaries-change---and-why-it-matter
